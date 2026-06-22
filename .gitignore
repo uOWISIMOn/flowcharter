@@ -1,0 +1,56 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Test, type-checker, and coverage caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# User-provided references, source code, and derived semantic data.
+# Keep only the public onboarding files inside sample/ and the empty input skeleton.
+sample/**
+!sample/README.md
+!sample/reference_pairs.example.csv
+input/**
+!input/.gitkeep
+output/
+
+# Additional local/private work areas.
+private/
+local_data/
+workspace/
+
+# Common raw C/C++/Arduino inputs accidentally placed outside sample/.
+*.c
+*.h
+*.cc
+*.cpp
+*.cxx
+*.hpp
+*.ino
+
+# Reference and generated draw.io documents outside the ignored data folders.
+*.drawio
+*.drawio.xml
+*.drawio.bkp
+.$*.bkp

@@ -1,0 +1,162 @@
+# Page size used by draw.io mxGraphModel.
+pages:
+  # The default style starts directly from external information and function pages.
+  overview: false
+
+page:
+  width: 27800
+  height: 3800
+  background: "#ffffff"
+  grid: true
+  grid_size: 10
+
+# Macro definition table placement and sizing.
+macro_table:
+  x: 240
+  y: -60
+  title: "オブジェクト形式マクロ定義"
+  header_height: 25
+  row_height: 25
+  col_widths:
+    name: 310
+    value: 80
+    meaning: 620
+
+# Structure definition tables generated from typedef struct blocks.
+structure_table:
+  x: 1500
+  y: -60
+  horizontal_gap: 35
+  vertical_gap: 45
+  header_height: 30
+  row_height: 25
+  col_widths:
+    label: 100
+    type: 70
+    name: 150
+    role: 280
+
+# Function information boxes.
+# Per-function x/y can be overridden by input/functions.csv.
+function_box:
+  # Keep functions.csv as layout data, but do not render function-detail boxes.
+  render_details: false
+  detail_style: "table"
+  default_x: 240
+  default_y: 1250
+  width: 1110
+  min_width: 620
+  height: 1900
+  min_height: 220
+  header_height: 30
+  row_height: 30
+  vertical_gap: 28
+  field_label_width: 90
+  auto_place: true
+  horizontal_gap: 180
+  flow_top_gap: 40
+  flow_right_padding: 120
+  flow_bottom_padding: 120
+  info_line_height: 12
+  info_top_padding: 54
+  detail_summary_height: 60
+  detail_col_widths:
+    label: 110
+    type: 180
+    name: 220
+    description: 600
+  # Keep each non-main flow column within the main function box height.
+  limit_column_height_to_main: true
+
+# Main flowchart layout.
+flowchart:
+  center_x: 493
+  start_y: 1381
+  vertical_gap: 28
+  if_after_gap: 56
+  if_merge_gap: 56
+  title_gap: 35
+  return_offset_x: 170
+  return_back_gap: 30
+  return_action_gap: 16
+  # Vertical offset from the bottom of a decision node to the first right-side branch box.
+  side_branch_y_offset: 28
+  function_gap_x: 4300
+  auto_columns: true
+  min_columns: 5
+  max_columns: 6
+  target_nodes_per_column: 14
+  section_target_nodes_per_column: 10
+  column_gap: 420
+  initializer_box_max_width: 560
+  connector_gap: 18
+  function_gap_y: 900
+
+# Node dimensions.
+nodes:
+  title:
+    width: 330
+    height: 80
+  start:
+    width: 100
+    height: 60
+  process:
+    width: 150
+    height: 70
+  if_check:
+    width: 140
+    height: 80
+  if_return:
+    width: 140
+    height: 80
+  for_start:
+    width: 210
+    height: 60
+  for_end:
+    width: 210
+    height: 60
+  connector:
+    width: 50
+    height: 50
+  return:
+    width: 120
+    height: 60
+  end:
+    width: 100
+    height: 60
+
+# Text and line settings.
+style_base:
+  font_family: "Arial"
+  font_size: 12
+  title_font_size: 16
+  table_font_size: 16
+  stroke_width: 2
+  thin_stroke_width: 1
+  stroke_color: "#000000"
+  fill_color: "#ffffff"
+  header_fill_color: "#E6E6E6"
+  edge_color: "#000000"
+
+# Raw draw.io style fragments. The generator should compose these with
+# style_base values where needed.
+drawio_styles:
+  title: "text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;labelBackgroundColor=#E6E6E6;spacingLeft=2;"
+  table_cell: "shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;overflow=hidden;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;"
+  function_box: "rounded=0;whiteSpace=wrap;html=1;align=left;labelBackgroundColor=#E6E6E6;fontColor=default;labelBorderColor=default;textShadow=0;spacingTop=0;spacing=0;spacingLeft=5;spacingBottom=0;horizontal=1;verticalAlign=top;"
+  process: "shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;"
+  rect: "rounded=0;whiteSpace=wrap;html=1;"
+  decision: "rhombus;whiteSpace=wrap;html=1;"
+  loop_limit: "html=1;shape=mxgraph.flowchart.loop_limit;whiteSpace=wrap;"
+  connector: "ellipse;whiteSpace=wrap;html=1;align=center;spacingRight=0;spacingLeft=3;"
+  start_end: "html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;"
+  text_label: "text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;"
+  edge: "edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;"
+  edge_dashed: "edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;"
+
+# Debug output settings.
+debug:
+  enabled: true
+  output_csv: "output/debug_layout.csv"
+  include_edges: true
+  include_source_rows: true
